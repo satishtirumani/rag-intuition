@@ -1,0 +1,26 @@
+langchain
+langchain-groq
+langchain-community
+langchain-openai
+faiss-cpu
+chromadb
+tiktoken
+sentence-transformers
+pypdf
+python-dotenv
+pymupdf
+unstructured
+pdfminer
+python-docx
+docx2txt
+pandas
+openpyxl
+jq
+matplotlib
+## Embeddings
+langchain-huggingface
+sentence-transformers
+langchain-experimental
+rank_bm25
+wikipedia
+langgraph
